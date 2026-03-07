@@ -7,17 +7,17 @@ export const metadata: Metadata = {
 
 export default function TeamPage() {
   return (
-    <main className="mx-auto max-w-6xl px-4 py-16">
-      <h1 className="text-4xl font-bold">Core Team & Members</h1>
-      <p className="mt-4 text-lg text-foreground/80">
+    <main className="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-16">
+      <h1 className="text-3xl font-bold sm:text-4xl">Core Team & Members</h1>
+      <p className="mt-3 text-base text-foreground/80 sm:mt-4 sm:text-lg">
         The people behind GeekRoom — dedicated to building and growing our
         tech community.
       </p>
-      <div className="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+      <div className="mt-8 grid gap-5 sm:mt-12 sm:grid-cols-2 sm:gap-8 lg:grid-cols-3">
         {[1, 2, 3].map((i) => (
           <article
             key={i}
-            className="rounded-lg border border-foreground/10 p-6"
+            className="rounded-lg border border-foreground/10 p-5 sm:p-6"
           >
             <div className="h-24 w-24 rounded-full bg-foreground/10" />
             <h3 className="mt-4 font-semibold">Member {i}</h3>

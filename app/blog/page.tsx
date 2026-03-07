@@ -14,17 +14,17 @@ const mockPosts = [
 
 export default function BlogPage() {
   return (
-    <main className="mx-auto max-w-4xl px-4 py-16">
-      <h1 className="text-4xl font-bold">Articles & Resources</h1>
-      <p className="mt-4 text-lg text-foreground/80">
+    <main className="mx-auto max-w-4xl px-4 py-10 sm:px-6 sm:py-16">
+      <h1 className="text-3xl font-bold sm:text-4xl">Articles & Resources</h1>
+      <p className="mt-3 text-base text-foreground/80 sm:mt-4 sm:text-lg">
         Tutorials, insights, and resources from the GeekRoom community.
       </p>
-      <ul className="mt-12 space-y-6">
+      <ul className="mt-8 space-y-4 sm:mt-12 sm:space-y-6">
         {mockPosts.map((post) => (
           <li key={post.slug}>
             <Link
               href={`/blog/${post.slug}`}
-              className="block rounded-lg border border-foreground/10 p-4 transition hover:border-foreground/20"
+              className="block min-h-[48px] rounded-lg border border-foreground/10 p-4 transition active:bg-foreground/5 hover:border-foreground/20"
             >
               <h3 className="font-semibold">{post.title}</h3>
               <p className="text-sm text-foreground/70">{post.date}</p>

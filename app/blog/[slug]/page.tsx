@@ -39,16 +39,16 @@ export default async function BlogPostPage({ params }: Props) {
   if (!post) notFound();
 
   return (
-    <main className="mx-auto max-w-4xl px-4 py-16">
+    <main className="mx-auto max-w-4xl px-4 py-10 sm:px-6 sm:py-16">
       <Link
         href="/blog"
-        className="text-sm font-medium text-foreground/70 hover:text-foreground"
+        className="inline-flex min-h-[44px] items-center text-sm font-medium text-foreground/70 hover:text-foreground"
       >
         ← Back to Blog
       </Link>
-      <h1 className="mt-6 text-4xl font-bold">{post.title}</h1>
+      <h1 className="mt-6 text-3xl font-bold sm:text-4xl">{post.title}</h1>
       <p className="mt-2 text-foreground/70">{post.date}</p>
-      <p className="mt-8 text-lg text-foreground/80">{post.content}</p>
+      <p className="mt-6 text-base text-foreground/80 sm:mt-8 sm:text-lg">{post.content}</p>
     </main>
   );
 }

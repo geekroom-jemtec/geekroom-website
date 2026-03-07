@@ -39,16 +39,16 @@ export default async function EventDetailPage({ params }: Props) {
   if (!event) notFound();
 
   return (
-    <main className="mx-auto max-w-4xl px-4 py-16">
+    <main className="mx-auto max-w-4xl px-4 py-10 sm:px-6 sm:py-16">
       <Link
         href="/events"
-        className="text-sm font-medium text-foreground/70 hover:text-foreground"
+        className="inline-flex min-h-[44px] items-center text-sm font-medium text-foreground/70 hover:text-foreground"
       >
         ← Back to Events
       </Link>
-      <h1 className="mt-6 text-4xl font-bold">{event.title}</h1>
+      <h1 className="mt-6 text-3xl font-bold sm:text-4xl">{event.title}</h1>
       <p className="mt-2 text-foreground/70">{event.date}</p>
-      <p className="mt-8 text-lg text-foreground/80">{event.description}</p>
+      <p className="mt-6 text-base text-foreground/80 sm:mt-8 sm:text-lg">{event.description}</p>
     </main>
   );
 }

@@ -17,20 +17,20 @@ export default function EventsPage() {
   const past = mockEvents.filter((e) => e.type === "past");
 
   return (
-    <main className="mx-auto max-w-6xl px-4 py-16">
-      <h1 className="text-4xl font-bold">Events</h1>
-      <p className="mt-4 text-lg text-foreground/80">
+    <main className="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-16">
+      <h1 className="text-3xl font-bold sm:text-4xl">Events</h1>
+      <p className="mt-3 text-base text-foreground/80 sm:mt-4 sm:text-lg">
         Workshops, hackathons, and tech talks by GeekRoom.
       </p>
 
-      <section className="mt-12">
-        <h2 className="text-2xl font-semibold">Upcoming</h2>
-        <ul className="mt-4 space-y-4">
+      <section className="mt-8 sm:mt-12">
+        <h2 className="text-xl font-semibold sm:text-2xl">Upcoming</h2>
+        <ul className="mt-3 space-y-3 sm:mt-4 sm:space-y-4">
           {upcoming.map((event) => (
             <li key={event.slug}>
               <Link
                 href={`/events/${event.slug}`}
-                className="block rounded-lg border border-foreground/10 p-4 transition hover:border-foreground/20"
+                className="block min-h-[48px] rounded-lg border border-foreground/10 p-4 transition active:bg-foreground/5 hover:border-foreground/20"
               >
                 <h3 className="font-semibold">{event.title}</h3>
                 <p className="text-sm text-foreground/70">{event.date}</p>
@@ -40,14 +40,14 @@ export default function EventsPage() {
         </ul>
       </section>
 
-      <section className="mt-12">
-        <h2 className="text-2xl font-semibold">Archive</h2>
-        <ul className="mt-4 space-y-4">
+      <section className="mt-8 sm:mt-12">
+        <h2 className="text-xl font-semibold sm:text-2xl">Archive</h2>
+        <ul className="mt-3 space-y-3 sm:mt-4 sm:space-y-4">
           {past.map((event) => (
             <li key={event.slug}>
               <Link
                 href={`/events/${event.slug}`}
-                className="block rounded-lg border border-foreground/10 p-4 transition hover:border-foreground/20"
+                className="block min-h-[48px] rounded-lg border border-foreground/10 p-4 transition active:bg-foreground/5 hover:border-foreground/20"
               >
                 <h3 className="font-semibold">{event.title}</h3>
                 <p className="text-sm text-foreground/70">{event.date}</p>
